@@ -1,0 +1,5 @@
+{
+  "name": "ContractForge",
+  "description": "A comprehensive web-based environment for building, testing, and learning how to create smart contracts. It combines a sandbox, pre-built templates, educational resources, and a guided quick-build system.",
+  "requestFramePermissions": []
+}
